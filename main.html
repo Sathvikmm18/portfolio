@@ -101,40 +101,6 @@
         </div>
       </section>
 
-      <section class="section" id="projects">
-        <div class="section-heading">
-          <p class="section-kicker">GitHub Projects</p>
-          <h2>Built for security, infrastructure, and intelligent automation.</h2>
-          <a href="https://github.com/Sathvikmm18" target="_blank" rel="noreferrer">View all on GitHub</a>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <span>Python / LangChain / FastAPI</span>
-            <h3>Multi-LLM Intelligent Assistant</h3>
-            <p>
-              AI assistant that routes prompts across multiple LLMs with model selection,
-              fallback handling, and optimization for response quality, latency, and cost.
-            </p>
-          </article>
-          <article class="project-card">
-            <span>Docker / Ubuntu / Nginx / Flask</span>
-            <h3>Docker-Based Multi-Service Infrastructure</h3>
-            <p>
-              Multi-container lab with SSH communication, secure networking, port mapping,
-              Apache, Nginx, and Flask deployments in isolated environments.
-            </p>
-          </article>
-          <article class="project-card">
-            <span>Kali / Metasploit / Burp Suite / Nmap</span>
-            <h3>Security Assessment & Penetration Testing Lab</h3>
-            <p>
-              Controlled offensive-security lab for reconnaissance, exploitation, web testing,
-              OWASP Top 10 discovery, and remediation documentation.
-            </p>
-          </article>
-        </div>
-      </section>
-
       <section class="section" id="devops">
         <div class="section-heading">
           <div>
@@ -147,7 +113,8 @@
           <article class="project-card">
             <div class="project-card-top">
               
-              <span>GitHub Actions / Docker / AWS EC2 / Nginx / Pytest</span>
+              <span class="project-index">CI/CD &amp; Cloud Deployment</span>
+              <ul class="project-tags" aria-label="Technology stack"><li>GitHub Actions</li><li>Docker</li><li>AWS EC2</li><li>Nginx</li><li>Pytest</li></ul>
               <br>
             </div>
             <br>
@@ -173,6 +140,76 @@
                 GitHub
               </a>
             </div>
+          </article>
+          <article class="project-card cloudguard" aria-labelledby="cloudguard-title">
+            <div class="project-card-top">
+              <span class="project-index">Featured project · Completed</span>
+              <span>AWS | Cloud Engineering | DevOps | SRE</span>
+            </div>
+            <h3 id="cloudguard-title">Project - 02: CloudGuard — Automated AWS Incident Response &amp; Self-Healing Infrastructure</h3>
+            <p>An event-driven AWS self-healing infrastructure platform that automates application failure detection, incident response, remediation and recovery verification. Integrates AWS-native services with a live reliability operations dashboard for infrastructure monitoring and incident analytics.</p>
+            <dl class="cloudguard-results">
+              <div><dt>100%</dt><dd>Recovery success across one test incident</dd></div>
+              <div><dt>2 seconds</dt><dd>Recorded remediation duration</dd></div>
+              <div><dt>1/1</dt><dd>Incident successfully resolved</dd></div>
+            </dl>
+            <p>Continuous, automated application health monitoring. Remediation duration does not represent total application downtime.</p>
+            <details class="cloudguard-details">
+              <summary>Features and technology</summary>
+              <ul>
+                <li>Continuous application health monitoring using CloudWatch.</li>
+                <li>Event-driven automation using EventBridge and Lambda.</li>
+                <li>Automated application recovery using AWS Systems Manager.</li>
+                <li>HTTP-based recovery verification.</li>
+                <li>DynamoDB incident tracking and SNS email notifications.</li>
+                <li>Live Flask-based reliability operations dashboard.</li>
+                <li>IAM-based security and access management.</li>
+              </ul>
+            </details>
+            <ul class="cloudguard-tags" aria-label="Technology stack">
+              <li>AWS EC2</li><li>VPC</li><li>IAM</li><li>CloudWatch</li><li>Lambda</li><li>EventBridge</li><li>Systems Manager</li><li>DynamoDB</li><li>SNS</li><li>Python</li><li>Bash</li><li>Flask</li><li>Boto3</li><li>Linux</li><li>JavaScript</li>
+            </ul>
+            <!-- Add project media here when assets/cloudguard-architecture.png and assets/dashboard-recovered.png are supplied. -->
+            <div class="project-actions">
+              <a class="button primary" href="https://github.com/Sathvikmm18/cloudguard-aws" target="_blank" rel="noopener noreferrer">View GitHub</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">GitHub Projects</p>
+          <h2>Built for security, infrastructure, and intelligent automation.</h2>
+          <a href="https://github.com/Sathvikmm18" target="_blank" rel="noreferrer">View all on GitHub</a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-index">AI &amp; Automation</span></div>
+            <ul class="project-tags" aria-label="Technology stack"><li>Python</li><li>LangChain</li><li>FastAPI</li></ul>
+            <h3>Multi-LLM Intelligent Assistant</h3>
+            <p>
+              AI assistant that routes prompts across multiple LLMs with model selection,
+              fallback handling, and optimization for response quality, latency, and cost.
+            </p>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-index">Container Infrastructure</span></div>
+            <ul class="project-tags" aria-label="Technology stack"><li>Docker</li><li>Ubuntu</li><li>Nginx</li><li>Flask</li></ul>
+            <h3>Docker-Based Multi-Service Infrastructure</h3>
+            <p>
+              Multi-container lab with SSH communication, secure networking, port mapping,
+              Apache, Nginx, and Flask deployments in isolated environments.
+            </p>
+          </article>
+          <article class="project-card">
+            <div class="project-card-top"><span class="project-index">Offensive Security</span></div>
+            <ul class="project-tags" aria-label="Technology stack"><li>Kali</li><li>Metasploit</li><li>Burp Suite</li><li>Nmap</li></ul>
+            <h3>Security Assessment & Penetration Testing Lab</h3>
+            <p>
+              Controlled offensive-security lab for reconnaissance, exploitation, web testing,
+              OWASP Top 10 discovery, and remediation documentation.
+            </p>
           </article>
         </div>
       </section>
