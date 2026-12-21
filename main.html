@@ -3,12 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sathvik M M | CyberSecurity & DevSecOps</title>
+
+    <title>Sathvik M M | Junior DevOps Engineer</title>
+
     <meta
       name="description"
-      content="Portfolio of Sathvik M M, CyberSecurity and DevOps engineer focused on offensive security, SIEM, cloud security, and secure delivery."
+      content="Portfolio of Sathvik M M, Junior DevOps Engineer focused on AWS Cloud, Linux, CI/CD automation, Terraform, Docker, infrastructure automation, and observability."
     />
+
     <link rel="stylesheet" href="styles.css" />
+
     <script>
       if (sessionStorage.getItem("introComplete") !== "1") {
         window.location.replace("index.html");
@@ -17,14 +21,24 @@
       }
     </script>
   </head>
+
   <body class="main-page">
-    <canvas class="space-canvas" id="spaceCanvas" aria-hidden="true"></canvas>
+
+    <canvas
+      class="space-canvas"
+      id="spaceCanvas"
+      aria-hidden="true">
+    </canvas>
+
+    <!-- Navigation -->
 
     <header class="site-header">
+
       <a class="brand" href="#home" aria-label="Sathvik M M home">
         <span class="brand-mark">SM</span>
         <span>Sathvik M M</span>
       </a>
+
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#work">Work</a>
         <a href="#projects">Projects</a>
@@ -32,245 +46,1011 @@
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
+
     </header>
 
     <main>
+
+      <!-- Hero Section -->
+
       <section class="hero" id="home">
+
         <div class="hero-grid">
+
           <div class="hero-copy">
-            <p class="eyebrow">DevOps, AWS & Cloud Security</p>
+
+            <p class="eyebrow">
+              Junior DevOps Engineer | AWS &amp; Cloud Infrastructure
+            </p>
+
             <h1>Sathvik M M</h1>
+
             <p class="hero-text">
-              Security-focused engineer building stronger systems through penetration testing,
-              SIEM monitoring, cloud security, and automated DevSecOps pipelines.
+              DevOps and Cloud Engineering professional focused on building
+              reliable, secure, and automated cloud infrastructure.
+              Hands-on experience with AWS, Docker, GitHub Actions,
+              Terraform, Linux, CI/CD pipelines, infrastructure monitoring,
+              and application deployment.
             </p>
+
             <div class="hero-actions" aria-label="Profile links">
-              <a class="button primary" href="sathvik_m_m_main_resume.pdf" target="_blank" rel="noreferrer">Resume</a>
-              <a class="button" href="https://github.com/Sathvikmm18" target="_blank" rel="noreferrer">GitHub</a>
-              <a class="button" href="https://www.linkedin.com/in/sathvik-m-m-a0185332b/" target="_blank" rel="noreferrer">LinkedIn</a>
-            </div>
-          </div>
 
-          <div class="portrait-stage" aria-label="Portrait of Sathvik M M">
-            <img src="profile-web.jpg" alt="Sathvik M M" />
-          </div>
-        </div>
-      </section>
+              <a
+                class="button primary"
+                href="sathvik_mm_devops_engineer.pdf"
+                target="_blank"
+                rel="noreferrer">
+                Resume
+              </a>
 
-      <section class="section stats-band" aria-label="Portfolio highlights">
-        <div>
-          <strong>2026</strong>
-          <span>B.E. Information Science & Engineering</span>
-        </div>
-        <div>
-          <strong>OWASP</strong>
-          <span>Web application assessments</span>
-        </div>
-        <div>
-          <strong>SIEM</strong>
-          <span>Splunk dashboards and alerting</span>
-        </div>
-        <div>
-          <strong>DevSecOps</strong>
-          <span>Docker, CI/CD, cloud security</span>
-        </div>
-      </section>
-
-      <section class="section split" id="work">
-        <div>
-          <p class="section-kicker">Experience</p>
-          <h2>Security operations with hands-on attack and defense.</h2>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span>Jun 2026 - Present</span>
-            <h3>Cybersecurity Trainee, Cyber Lancers Pvt Ltd</h3>
-            <p>
-              Configuring Splunk SIEM dashboards for log ingestion, event correlation,
-              automated alert management, and threat monitoring across distributed systems.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <span>Feb 2026 - Jun 2026</span>
-            <h3>Cybersecurity Intern, Cyber Lancers Pvt Ltd</h3>
-            <p>
-              Conducted web application security assessments, analyzed traffic with Wireshark
-              and Burp Suite, and documented remediation strategies using MITRE ATT&CK.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="devops">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">DevOps &amp; DevSecOps Projects</p>
-            <h2>CI/CD, cloud, automation, and infrastructure.</h2>
-          </div>
-          <a href="https://github.com/Sathvikmm18" target="_blank" rel="noreferrer">View all on GitHub</a>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-card-top">
-              
-              <span class="project-index">CI/CD &amp; Cloud Deployment</span>
-              <ul class="project-tags" aria-label="Technology stack"><li>GitHub Actions</li><li>Docker</li><li>AWS EC2</li><li>Nginx</li><li>Pytest</li></ul>
-              <br>
-            </div>
-            <br>
-            <h3>Project - 01: Automated Web Application Deployment</h3>
-            <br>
-            <p>
-              Automated CI/CD pipeline for a FastAPI application covering testing,
-              Docker packaging, image publishing, and deployment to AWS EC2 behind Nginx.
-            </p>
-            <br>
-            <p class="project-workflow">
-              GitHub → GitHub Actions → Pytest → Docker → Docker Hub → AWS EC2 → Nginx → Live App
-            </p>
-            <br>
-            <div class="project-actions">
-              <a class="button primary" href="https://github.com/Sathvikmm18/devops-webapp" target="_blank" rel="noreferrer">
-                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
-                  <path
-                    fill="currentColor"
-                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.68 7.68 0 0 1 8 4.77c.68.003 1.36.092 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"
-                  />
-                </svg>
+              <a
+                class="button"
+                href="https://github.com/Sathvikmm18"
+                target="_blank"
+                rel="noreferrer">
                 GitHub
               </a>
+
+              <a
+                class="button"
+                href="https://www.linkedin.com/in/sathvik-m-m-a0185332b/"
+                target="_blank"
+                rel="noreferrer">
+                LinkedIn
+              </a>
+
             </div>
-          </article>
-          <article class="project-card cloudguard" aria-labelledby="cloudguard-title">
-            <div class="project-card-top">
-              <span class="project-index">Featured project · Completed</span>
-              <span>AWS | Cloud Engineering | DevOps | SRE</span>
-            </div>
-            <h3 id="cloudguard-title">Project - 02: CloudGuard — Automated AWS Incident Response &amp; Self-Healing Infrastructure</h3>
-            <p>An event-driven AWS self-healing infrastructure platform that automates application failure detection, incident response, remediation and recovery verification. Integrates AWS-native services with a live reliability operations dashboard for infrastructure monitoring and incident analytics.</p>
-         
-            <p>Continuous, automated application health monitoring. Remediation duration does not represent total application downtime.</p>
-            <details class="cloudguard-details">
-              <summary>Features and technology</summary>
-              <ul>
-                <li>Continuous application health monitoring using CloudWatch.</li>
-                <li>Event-driven automation using EventBridge and Lambda.</li>
-                <li>Automated application recovery using AWS Systems Manager.</li>
-                <li>HTTP-based recovery verification.</li>
-                <li>DynamoDB incident tracking and SNS email notifications.</li>
-                <li>Live Flask-based reliability operations dashboard.</li>
-                <li>IAM-based security and access management.</li>
-              </ul>
-            </details>
-            <ul class="cloudguard-tags" aria-label="Technology stack">
-              <li>AWS EC2</li><li>VPC</li><li>IAM</li><li>CloudWatch</li><li>Lambda</li><li>EventBridge</li><li>Systems Manager</li><li>DynamoDB</li><li>SNS</li><li>Python</li><li>Bash</li><li>Flask</li><li>Boto3</li><li>Linux</li><li>JavaScript</li>
-            </ul>
-            <!-- Add project media here when assets/cloudguard-architecture.png and assets/dashboard-recovered.png are supplied. -->
-            <div class="project-actions">
-              <a class="button primary" href="https://github.com/Sathvikmm18/cloudguard-aws" target="_blank" rel="noopener noreferrer">View GitHub</a>
-            </div>
-          </article>
+
+          </div>
+
+          <div
+            class="portrait-stage"
+            aria-label="Portrait of Sathvik M M">
+
+            <img src="profile-web.jpg" alt="Sathvik M M" />
+
+          </div>
+
         </div>
+
       </section>
+
+      <!-- Portfolio Highlights -->
+
+      <section
+        class="section stats-band"
+        aria-label="Portfolio highlights">
+
+        <div>
+          <strong>2026</strong>
+          <span>B.E. Information Science &amp; Engineering</span>
+        </div>
+
+        <div>
+          <strong>AWS</strong>
+          <span>Cloud Infrastructure &amp; Networking</span>
+        </div>
+
+        <div>
+          <strong>Terraform</strong>
+          <span>Infrastructure as Code &amp; Automation</span>
+        </div>
+
+        <div>
+          <strong>CI/CD</strong>
+          <span>Docker, GitHub Actions &amp; Automated Delivery</span>
+        </div>
+
+      </section>
+
+      <!-- Professional Experience -->
+
+      <section class="section split" id="work">
+
+        <div>
+
+          <p class="section-kicker">Experience</p>
+
+          <h2>
+            Cloud infrastructure, automation, and operational reliability.
+          </h2>
+
+        </div>
+
+        <div class="timeline">
+
+          <article class="timeline-item">
+
+            <span>Jun 2026 - Present</span>
+
+            <h3>
+              Junior DevOps Engineer, Cyber Lancers Pvt Ltd
+            </h3>
+
+            <p>
+              Supporting containerized applications using Docker,
+              Docker Compose, Nginx, and Linux environments.
+              Working with infrastructure monitoring, centralized logging,
+              dashboards, and alerting using Prometheus, Grafana,
+              Splunk, and Datadog.
+            </p>
+
+            <p>
+              Building CI/CD pipelines using Git, GitHub Actions,
+              Docker, and automated deployment workflows through
+              hands-on projects. Developing AWS cloud infrastructure
+              and Infrastructure as Code using Terraform.
+            </p>
+
+            <p>
+              Performing Linux administration, infrastructure
+              troubleshooting, application backup and recovery testing,
+              system configuration, and technical documentation
+              to support operational reliability.
+            </p>
+
+          </article>
+
+          <article class="timeline-item">
+
+            <span>Feb 2026 - Jun 2026</span>
+
+            <h3>
+              Cybersecurity Intern, Cyber Lancers Pvt Ltd
+            </h3>
+
+            <p>
+              Configured Prometheus exporters, infrastructure monitoring
+              dashboards, and alerting rules for system availability
+              and resource utilization.
+            </p>
+
+            <p>
+              Supported virtual machine provisioning, Linux environments,
+              network configuration, infrastructure testing,
+              technical troubleshooting, and cybersecurity lab operations.
+            </p>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- DevOps Projects -->
+
+      <section class="section" id="devops">
+
+        <div class="section-heading">
+
+          <div>
+
+            <p class="section-kicker">
+              DevOps &amp; Cloud Engineering Projects
+            </p>
+
+            <h2>
+              CI/CD, cloud infrastructure, automation, and reliability.
+            </h2>
+
+          </div>
+
+          <a
+            href="https://github.com/Sathvikmm18"
+            target="_blank"
+            rel="noreferrer">
+            View all on GitHub
+          </a>
+
+        </div>
+
+        <div class="project-grid">
+
+          <!-- Project 01 -->
+
+          <article class="project-card">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                CI/CD &amp; Cloud Deployment
+              </span>
+
+              <ul class="project-tags" aria-label="Technology stack">
+                <li>GitHub Actions</li>
+                <li>Docker</li>
+                <li>AWS EC2</li>
+                <li>Nginx</li>
+                <li>Pytest</li>
+              </ul>
+
+            </div>
+
+            <h3>
+              Automated Web Application Deployment
+            </h3>
+
+            <p>
+              Built an end-to-end automated CI/CD pipeline for a
+              FastAPI application covering automated testing,
+              Docker image building, Docker Hub publishing,
+              and application deployment on AWS EC2.
+            </p>
+
+            <p>
+              Configured Nginx as a reverse proxy, SSH authentication,
+              and GitHub Secrets for secure and repeatable
+              application releases.
+            </p>
+
+            <p class="project-workflow">
+              GitHub → GitHub Actions → Pytest → Docker →
+              Docker Hub → AWS EC2 → Nginx → Live App
+            </p>
+
+            <div class="project-actions">
+
+              <a
+                class="button primary"
+                href="https://github.com/Sathvikmm18/devops-webapp"
+                target="_blank"
+                rel="noreferrer">
+                View GitHub
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- Project 02 -->
+
+          <article
+            class="project-card cloudguard"
+            aria-labelledby="cloudguard-title">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Automated Incident Response
+              </span>
+
+              <span>
+                AWS | DevOps | SRE | Cloud Engineering
+              </span>
+
+            </div>
+
+            <h3 id="cloudguard-title">
+              CloudGuard — Automated AWS Incident Response
+              &amp; Self-Healing Infrastructure
+            </h3>
+
+            <p>
+              An event-driven AWS self-healing infrastructure platform
+              that automates application failure detection,
+              incident response, remediation, and recovery verification.
+            </p>
+
+            <p>
+              Integrates AWS-native services with a reliability
+              operations dashboard for infrastructure monitoring,
+              incident tracking, and operational analytics.
+            </p>
+
+            <details class="cloudguard-details">
+
+              <summary>Features and technology</summary>
+
+              <ul>
+
+                <li>
+                  Continuous application health monitoring
+                  using AWS CloudWatch.
+                </li>
+
+                <li>
+                  Event-driven automation using Amazon EventBridge
+                  and AWS Lambda.
+                </li>
+
+                <li>
+                  Automated application recovery using
+                  AWS Systems Manager.
+                </li>
+
+                <li>
+                  HTTP-based application recovery verification.
+                </li>
+
+                <li>
+                  DynamoDB-based incident tracking.
+                </li>
+
+                <li>
+                  SNS email notifications.
+                </li>
+
+                <li>
+                  Flask-based reliability operations dashboard.
+                </li>
+
+                <li>
+                  IAM-based security and access management.
+                </li>
+
+              </ul>
+
+            </details>
+
+            <ul class="cloudguard-tags" aria-label="Technology stack">
+
+              <li>AWS EC2</li>
+              <li>VPC</li>
+              <li>IAM</li>
+              <li>CloudWatch</li>
+              <li>Lambda</li>
+              <li>EventBridge</li>
+              <li>Systems Manager</li>
+              <li>DynamoDB</li>
+              <li>SNS</li>
+              <li>Python</li>
+              <li>Bash</li>
+              <li>Flask</li>
+              <li>Boto3</li>
+              <li>Linux</li>
+
+            </ul>
+
+            <div class="project-actions">
+
+              <a
+                class="button primary"
+                href="https://github.com/Sathvikmm18/cloudguard-aws"
+                target="_blank"
+                rel="noopener noreferrer">
+                View GitHub
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- Project 03 -->
+
+          <article class="project-card">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Infrastructure as Code
+              </span>
+
+              <ul class="project-tags" aria-label="Technology stack">
+
+                <li>Terraform</li>
+                <li>AWS</li>
+                <li>VPC</li>
+                <li>HCL</li>
+                <li>Git</li>
+
+              </ul>
+
+            </div>
+
+            <h3>
+              Terraform — AWS VPC Lifecycle Management
+            </h3>
+
+            <p>
+              Automated AWS VPC infrastructure provisioning using
+              Terraform and Infrastructure as Code principles.
+            </p>
+
+            <p>
+              Implemented variable-driven configuration, resource
+              tagging, CIDR modification, resource replacement,
+              Terraform state management, and infrastructure cleanup.
+            </p>
+
+            <p class="project-workflow">
+              Terraform Init → Validate → Plan → Apply →
+              Infrastructure Management → Destroy
+            </p>
+
+            <div class="project-actions">
+
+              <a
+                class="button primary"
+                href="https://github.com/Sathvikmm18/terraform-aws-vpc-project-1"
+                target="_blank"
+                rel="noopener noreferrer">
+                View GitHub
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- Project 04 -->
+
+          <article class="project-card">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Cloud Networking
+              </span>
+
+              <ul class="project-tags" aria-label="Technology stack">
+
+                <li>AWS VPC</li>
+                <li>EC2</li>
+                <li>VPC Peering</li>
+                <li>Route Tables</li>
+                <li>Linux</li>
+
+              </ul>
+
+            </div>
+
+            <h3>
+              AWS Inter-Region VPC Peering
+            </h3>
+
+            <p>
+              Implemented private network connectivity between
+              independent AWS VPCs across different regions.
+            </p>
+
+            <p>
+              Configured VPC peering, route tables, security groups,
+              and EC2 instances to establish secure bidirectional
+              communication using private IP addresses.
+            </p>
+
+            <div class="project-actions">
+
+              <a
+                class="button primary"
+                href="https://github.com/Sathvikmm18/aws-inter-region-vpc-peering"
+                target="_blank"
+                rel="noopener noreferrer">
+                View GitHub
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- Project 05 -->
+
+          <article class="project-card">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                AWS Network Architecture
+              </span>
+
+              <ul class="project-tags" aria-label="Technology stack">
+
+                <li>AWS</li>
+                <li>Transit Gateway</li>
+                <li>VPC</li>
+                <li>EC2</li>
+                <li>Networking</li>
+
+              </ul>
+
+            </div>
+
+            <h3>
+              AWS Multi-VPC Transit Gateway Architecture
+            </h3>
+
+            <p>
+              Designed a centralized hub-and-spoke network architecture
+              connecting four independent AWS VPCs through
+              AWS Transit Gateway.
+            </p>
+
+            <p>
+              Configured Transit Gateway attachments, route tables,
+              security groups, and EC2 instances.
+              Successfully validated all 12 connectivity tests
+              across the four VPCs.
+            </p>
+
+          </article>
+
+          <!-- Project 06 -->
+
+          <article class="project-card">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Private Cloud Connectivity
+              </span>
+
+              <ul class="project-tags" aria-label="Technology stack">
+
+                <li>AWS VPC</li>
+                <li>EC2</li>
+                <li>S3</li>
+                <li>IAM</li>
+                <li>VPC Endpoint</li>
+
+              </ul>
+
+            </div>
+
+            <h3>
+              AWS VPC Endpoint — Private S3 Connectivity
+            </h3>
+
+            <p>
+              Implemented an AWS network architecture with public
+              and private subnets, separate route tables, EC2
+              instances, and a Gateway VPC Endpoint.
+            </p>
+
+            <p>
+              Enabled private EC2 instances to access Amazon S3
+              using IAM roles and private network connectivity,
+              without requiring public IP addresses or direct
+              internet access.
+            </p>
+
+          </article>
+
+          <!-- Project 07 -->
+
+          <article class="project-card">
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Monitoring &amp; Observability
+              </span>
+
+              <ul class="project-tags" aria-label="Technology stack">
+
+                <li>Prometheus</li>
+                <li>Grafana</li>
+                <li>Alertmanager</li>
+                <li>Node Exporter</li>
+                <li>Linux</li>
+
+              </ul>
+
+            </div>
+
+            <h3>
+              Infrastructure Monitoring &amp; Alerting System
+            </h3>
+
+            <p>
+              Implemented centralized infrastructure monitoring
+              across Linux virtual machines using Prometheus,
+              Grafana, Node Exporter, and Alertmanager.
+            </p>
+
+            <p>
+              Configured monitoring dashboards and alerting rules
+              for CPU utilization, memory consumption, disk usage,
+              network traffic, instance availability,
+              and scheduled-job failures.
+            </p>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- Additional Projects -->
 
       <section class="section" id="projects">
+
         <div class="section-heading">
-          <p class="section-kicker">GitHub Projects</p>
-          <h2>Built for security, infrastructure, and intelligent automation.</h2>
-          <a href="https://github.com/Sathvikmm18" target="_blank" rel="noreferrer">View all on GitHub</a>
+
+          <p class="section-kicker">
+            GitHub Projects
+          </p>
+
+          <h2>
+            Containerization and intelligent automation.
+          </h2>
+
+          <a
+            href="https://github.com/Sathvikmm18"
+            target="_blank"
+            rel="noreferrer">
+            View all on GitHub
+          </a>
+
         </div>
+
         <div class="project-grid">
+
           <article class="project-card">
-            <div class="project-card-top"><span class="project-index">AI &amp; Automation</span></div>
-            <ul class="project-tags" aria-label="Technology stack"><li>Python</li><li>LangChain</li><li>FastAPI</li></ul>
-            <h3>Multi-LLM Intelligent Assistant</h3>
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Container Infrastructure
+              </span>
+
+            </div>
+
+            <ul class="project-tags" aria-label="Technology stack">
+
+              <li>Docker</li>
+              <li>Ubuntu</li>
+              <li>Nginx</li>
+              <li>Flask</li>
+
+            </ul>
+
+            <h3>
+              Docker-Based Multi-Service Infrastructure
+            </h3>
+
             <p>
-              AI assistant that routes prompts across multiple LLMs with model selection,
-              fallback handling, and optimization for response quality, latency, and cost.
+              Built multi-container laboratory environments with
+              secure networking, SSH communication, port mapping,
+              Apache, Nginx, and Flask application deployments.
             </p>
+
           </article>
+
           <article class="project-card">
-            <div class="project-card-top"><span class="project-index">Container Infrastructure</span></div>
-            <ul class="project-tags" aria-label="Technology stack"><li>Docker</li><li>Ubuntu</li><li>Nginx</li><li>Flask</li></ul>
-            <h3>Docker-Based Multi-Service Infrastructure</h3>
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                AI &amp; Automation
+              </span>
+
+            </div>
+
+            <ul class="project-tags" aria-label="Technology stack">
+
+              <li>Python</li>
+              <li>LangChain</li>
+              <li>FastAPI</li>
+
+            </ul>
+
+            <h3>
+              Multi-LLM Intelligent Assistant
+            </h3>
+
             <p>
-              Multi-container lab with SSH communication, secure networking, port mapping,
-              Apache, Nginx, and Flask deployments in isolated environments.
+              AI assistant that routes prompts across multiple
+              language models with model selection, fallback
+              handling, and optimization for response quality,
+              latency, and cost.
             </p>
+
           </article>
+
           <article class="project-card">
-            <div class="project-card-top"><span class="project-index">Offensive Security</span></div>
-            <ul class="project-tags" aria-label="Technology stack"><li>Kali</li><li>Metasploit</li><li>Burp Suite</li><li>Nmap</li></ul>
-            <h3>Security Assessment & Penetration Testing Lab</h3>
+
+            <div class="project-card-top">
+
+              <span class="project-index">
+                Application Development
+              </span>
+
+            </div>
+
+            <ul class="project-tags" aria-label="Technology stack">
+
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>React</li>
+              <li>Vite</li>
+              <li>Git</li>
+
+            </ul>
+
+            <h3>
+              DocuFlow — Local PDF Workspace
+            </h3>
+
             <p>
-              Controlled offensive-security lab for reconnaissance, exploitation, web testing,
-              OWASP Top 10 discovery, and remediation documentation.
+              Developed a local document processing application
+              supporting batch document conversion, PDF merging,
+              compression, splitting, and document management.
             </p>
+
+            <p>
+              Built using FastAPI and React, with a focus on
+              application integration, local processing,
+              and user privacy.
+            </p>
+
           </article>
+
         </div>
+
       </section>
+
+      <!-- Technical Skills -->
 
       <section class="section skills-section" id="skills">
+
         <div>
-          <p class="section-kicker">Stack</p>
-          <h2>Security tooling across attack, monitor, ship, and harden.</h2>
+
+          <p class="section-kicker">
+            Technical Skills
+          </p>
+
+          <h2>
+            Cloud infrastructure, DevOps automation, and observability.
+          </h2>
+
         </div>
+
         <div class="skills-grid">
+
           <article>
-            <h3>Cybersecurity</h3>
-            <p>Penetration Testing, Vulnerability Assessment, OWASP Top 10, Incident Response, Threat Intelligence, MITRE ATT&CK.</p>
+
+            <h3>AWS Cloud Infrastructure</h3>
+
+            <p>
+              EC2, VPC, S3, IAM, EBS, EFS, RDS, Lambda,
+              CloudWatch, Route 53, CloudFront, Auto Scaling,
+              Application Load Balancer, AWS CLI, AMI,
+              Snapshots, NAT Gateway, and Internet Gateway.
+            </p>
+
           </article>
+
           <article>
-            <h3>SIEM & Monitoring</h3>
-            <p>Splunk, SPL, dashboards, alerts, Prometheus, Grafana, Datadog, security analytics.</p>
+
+            <h3>DevOps &amp; CI/CD</h3>
+
+            <p>
+              Docker, Docker Compose, Git, GitHub,
+              GitHub Actions, Docker Hub, Nginx,
+              CI/CD Pipelines, Automated Testing,
+              Containerization, and Application Deployment.
+            </p>
+
           </article>
+
           <article>
-            <h3>Tools</h3>
-            <p>Burp Suite, Metasploit, Nmap, Wireshark, OWASP ZAP, Nessus, Nikto, SQLmap, John the Ripper, Kali Linux, Trivy, Snyk.</p>
+
+            <h3>Infrastructure as Code</h3>
+
+            <p>
+              Terraform, Infrastructure Provisioning,
+              Terraform State Management, Variables,
+              Resource Lifecycle Management, Resource Tagging,
+              and Infrastructure Automation.
+            </p>
+
           </article>
+
           <article>
-            <h3>DevSecOps & Cloud</h3>
-            <p>Docker, Kubernetes, Jenkins, GitHub Actions, Terraform, Ansible, AWS EC2, S3, IAM, CI/CD security.</p>
+
+            <h3>Orchestration &amp; Configuration Management</h3>
+
+            <p>
+              Foundational knowledge of Kubernetes,
+              Jenkins, Ansible, Container Orchestration,
+              and Configuration Management.
+            </p>
+
           </article>
+
           <article>
-            <h3>Programming</h3>
-            <p>Python, Bash, SQL, Flask, Django, Git, Maven, Gradle.</p>
+
+            <h3>Monitoring &amp; Observability</h3>
+
+            <p>
+              Prometheus, Grafana, Alertmanager,
+              Node Exporter, Pushgateway, Splunk,
+              Datadog, AWS CloudWatch, Centralized Logging,
+              Monitoring Dashboards, and Infrastructure Alerting.
+            </p>
+
           </article>
+
           <article>
-            <h3>Networking</h3>
-            <p>Kali Linux, Ubuntu, Windows, Cisco Packet Tracer, TCP/IP, DNS, HTTP, SSH.</p>
+
+            <h3>Linux Administration</h3>
+
+            <p>
+              Ubuntu, Amazon Linux, Linux System Administration,
+              SSH, Systemd, Process Management, File Permissions,
+              Virtualization, System Configuration,
+              and Infrastructure Troubleshooting.
+            </p>
+
           </article>
+
+          <article>
+
+            <h3>Cloud Networking</h3>
+
+            <p>
+              TCP/IP, DNS, HTTP/HTTPS, SSH,
+              Public and Private Subnets, Route Tables,
+              Security Groups, NACLs, VPC Peering,
+              Transit Gateway, and VPC Endpoints.
+            </p>
+
+          </article>
+
+          <article>
+
+            <h3>Programming &amp; Scripting</h3>
+
+            <p>
+              Python, Bash, SQL, FastAPI, Flask,
+              Django, JavaScript, REST APIs,
+              Pytest, and Automation Scripting.
+            </p>
+
+          </article>
+
+          <article>
+
+            <h3>DevSecOps &amp; Cloud Security</h3>
+
+            <p>
+              AWS IAM, Least Privilege, Network Segmentation,
+              Access Control, GitHub Secrets,
+              Secure Infrastructure Configuration,
+              and Security Monitoring.
+            </p>
+
+          </article>
+
         </div>
+
       </section>
+
+      <!-- Education -->
 
       <section class="section credential-band">
+
         <div>
-          <p class="section-kicker">Certifications</p>
-          <h2>Learning path aligned with offensive security and cloud delivery.</h2>
+
+          <p class="section-kicker">
+            Education
+          </p>
+
+          <h2>
+            Bachelor of Engineering
+          </h2>
+
         </div>
+
         <ul>
-          <li>RedTeam Certified Penetration Tester (CPT v3)</li>
-          <li>AWS Job Roles in Cloud - Amazon Web Services</li>
-          <li>Prompt Design in Vertex AI - Google Cloud</li>
-          <li>DevOps Engineer - Tutedude (In Progress)</li>
+
+          <li>Information Science &amp; Engineering</li>
+
+          <li>AMC Engineering College, Bengaluru</li>
+
+          <li>2022 - 2026</li>
+
+          <li>CGPA: 7.6/10</li>
+
         </ul>
+
       </section>
 
-      <section class="section contact" id="contact">
+      <!-- Certifications -->
+
+      <section class="section credential-band">
+
         <div>
-          <p class="section-kicker">Contact</p>
-          <h2>Let's build, break, monitor, and harden the next system.</h2>
+
+          <p class="section-kicker">
+            Certifications &amp; Training
+          </p>
+
+          <h2>
+            Continuous learning in DevOps and cloud engineering.
+          </h2>
+
         </div>
-        <div class="contact-links">
-          <a href="mailto:sathvikmm18@gmail.com">sathvikmm18@gmail.com</a>
-          <a href="tel:+919591482396">+91 95914 82396</a>
-          <a href="https://www.linkedin.com/in/sathvik-m-m-a0185332b/" target="_blank" rel="noreferrer">LinkedIn Profile</a>
-          <a href="https://github.com/Sathvikmm18" target="_blank" rel="noreferrer">GitHub Portfolio</a>
-          <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a>
-        </div>
+
+        <ul>
+
+          <li>
+            AWS Job Roles in Cloud - Amazon Web Services
+          </li>
+
+          <li>
+            DevOps Engineer - Tutedude (In Progress)
+          </li>
+
+          <li>
+            Prompt Design in Vertex AI - Google Cloud
+          </li>
+
+          <li>
+            RedTeam Certified Penetration Tester (CPT v3)
+          </li>
+
+        </ul>
+
       </section>
+
+      <!-- Contact -->
+
+      <section class="section contact" id="contact">
+
+        <div>
+
+          <p class="section-kicker">
+            Contact
+          </p>
+
+          <h2>
+            Let's build reliable, scalable, and automated
+            cloud infrastructure.
+          </h2>
+
+          <p>
+            Open to opportunities in Junior DevOps Engineering,
+            Cloud Engineering, DevSecOps, Infrastructure Engineering,
+            and Site Reliability Engineering.
+          </p>
+
+        </div>
+
+        <div class="contact-links">
+
+          <a href="mailto:sathvikmm18@gmail.com">
+            sathvikmm18@gmail.com
+          </a>
+
+          <a href="tel:+919591482396">
+            +91 95914 82396
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/sathvik-m-m-a0185332b/"
+            target="_blank"
+            rel="noreferrer">
+            LinkedIn Profile
+          </a>
+
+          <a
+            href="https://github.com/Sathvikmm18"
+            target="_blank"
+            rel="noreferrer">
+            GitHub Portfolio
+          </a>
+
+          <a
+            href="https://sathvikmm.in"
+            target="_blank"
+            rel="noreferrer">
+            Personal Portfolio
+          </a>
+
+          <a
+            href="https://www.youtube.com/"
+            target="_blank"
+            rel="noreferrer">
+            YouTube
+          </a>
+
+        </div>
+
+      </section>
+
     </main>
 
     <script src="script.js"></script>
+
   </body>
 </html>
